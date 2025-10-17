@@ -1,0 +1,16 @@
+{
+  "cart_key": "1",
+  "cart_hash": "d24ac79a778cebf33b54bd7869146494",
+  "items": [
+    {
+      "item_key": "1te2st",
+      "id": 1,
+      "name": "test",
+      "price": "1000",
+      "featured_image": "test",
+      "quantity": {
+        "value": 1
+      }
+    }
+  ]
+}

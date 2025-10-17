@@ -1,0 +1,27 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:autoMirrored="true" android:height="24dp" android:viewportHeight="512" android:viewportWidth="512" android:width="24dp">
+      
+    <path android:fillColor="#0550ff" android:pathData="M512,256C512,114.62 397.39,0 256,0C114.62,0 0,114.62 0,256s114.62,256 256,256c20.67,0 40.76,-2.47 60.02,-7.09l188.89,-188.89C509.53,296.76 512,276.67 512,256z"/>
+      
+    <path android:fillColor="#000a07" android:pathData="M504.91,316.02L350.45,161.55l-188.89,188.89l154.46,154.46C409.19,482.52 482.52,409.19 504.91,316.02z"/>
+      
+    <path android:fillColor="#FFFFFF" android:pathData="M256,450.78m-11.13,0a11.13,11.13 0,1 1,22.26 0a11.13,11.13 0,1 1,-22.26 0"/>
+      
+    <path android:fillColor="#FFFFFF" android:pathData="M256,61.21m-11.13,0a11.13,11.13 0,1 1,22.26 0a11.13,11.13 0,1 1,-22.26 0"/>
+      
+    <path android:fillColor="#FFFFFF" android:pathData="M61.22,256m-11.13,0a11.13,11.13 0,1 1,22.26 0a11.13,11.13 0,1 1,-22.26 0"/>
+      
+    <path android:fillColor="#FFFFFF" android:pathData="M450.78,256m-11.13,0a11.13,11.13 0,1 1,22.26 0a11.13,11.13 0,1 1,-22.26 0"/>
+      
+    <path android:fillColor="#FFFFFF" android:pathData="M393.74,393.73m-11.13,0a11.13,11.13 0,1 1,22.26 0a11.13,11.13 0,1 1,-22.26 0"/>
+      
+    <path android:fillColor="#FFFFFF" android:pathData="M118.27,118.26m-11.13,0a11.13,11.13 0,1 1,22.26 0a11.13,11.13 0,1 1,-22.26 0"/>
+      
+    <path android:fillColor="#FFFFFF" android:pathData="M118.27,393.73m-11.13,0a11.13,11.13 0,1 1,22.26 0a11.13,11.13 0,1 1,-22.26 0"/>
+      
+    <path android:fillColor="#FFFFFF" android:pathData="M393.74,118.26m-11.13,0a11.13,11.13 0,1 1,22.26 0a11.13,11.13 0,1 1,-22.26 0"/>
+      
+    <path android:fillColor="#FFFFFF" android:pathData="M310.98,134.23l-176.74,176.74c20.96,46.34 67.59,78.59 121.76,78.59c73.77,0 133.57,-59.8 133.57,-133.57C389.57,201.83 357.32,155.19 310.98,134.23z"/>
+      
+    <path android:fillColor="#006eff" android:pathData="M122.44,255.99c0,19.6 4.22,38.21 11.8,54.98c16.77,7.58 35.38,11.8 54.98,11.8c73.77,0 133.57,-59.8 133.57,-133.57c0,-19.6 -4.22,-38.21 -11.8,-54.98c-16.77,-7.58 -35.38,-11.8 -54.98,-11.8C182.24,122.43 122.44,182.23 122.44,255.99z"/>
+    
+</vector>
